@@ -8,7 +8,7 @@
   },
   "type": "module",
   "bin": {
-    "qijiu": "./bin/qijiu.js"
+    "qijiu": "./bin/qijiu.mjs"
   },
   "scripts": {
     "build": "node build.mjs && pkg dist/bundle.cjs --targets node18-linux-x64 --output dist/qijiu",
