@@ -8,7 +8,7 @@
   },
   "type": "module",
   "bin": {
-    "qijiu-agent": "./bin/qijiu.cjs"
+    "qijiu": "./bin/qijiu.cjs"
   },
   "scripts": {
     "build": "node build.mjs && pkg dist/bundle.cjs --targets node18-linux-x64 --output dist/qijiu",
