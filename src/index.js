@@ -47,12 +47,12 @@ if (args.length === 0) {
   console.log("  qijiu <模块> <工具名> <参数...>         查询");
   console.log("");
   console.log("模块:");
-  console.log("  company     企业基座   (18 tools)");
+  console.log("  company     企业基座   (20 tools)");
   console.log("  risk        风控大脑   (8 tools)");
   console.log("  ipr         知产引擎   (7 tools)");
   console.log("  operation   经营罗盘   (8 tools)");
   console.log("  history     历史存档   (10 tools)");
-  console.log("  person      董监高画像 (10 tools)");
+  console.log("  industry    行业数据   (1 tool)");
   console.log("");
   console.log("示例:");
   console.log("  qijiu company get_company_baseinfo 阿里巴巴");

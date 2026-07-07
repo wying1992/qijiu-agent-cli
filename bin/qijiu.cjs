@@ -1,4 +1,8 @@
 #!/usr/bin/env node
-// qijiu-agent-cli CommonJS bin wrapper
-// The ESM source lives in ../src/
-import("../src/index.js");
+// qijiu-cli bin wrapper — CommonJS entry for npm global install
+(async () => {
+  const { default: main } = await import("../src/index.js");
+})().catch((err) => {
+  console.error("❌", err.message);
+  process.exit(1);
+});

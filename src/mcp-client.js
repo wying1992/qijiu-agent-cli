@@ -11,7 +11,7 @@ const MODULE_PATHS = {
   ipr:       "/mcp/ipr/stream",
   operation: "/mcp/operation/stream",
   history:   "/mcp/history/stream",
-  person:    "/mcp/person/stream",
+  industry:  "/mcp/industry/stream",
 };
 
 export async function connectAndCall(config, moduleName, toolName, rawArgs) {
