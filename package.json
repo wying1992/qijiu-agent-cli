@@ -4,7 +4,7 @@
   "description": "企久数据 CLI - 企业大数据智能查询工具",
   "repository": {
     "type": "git",
-    "url": "https://github.com/wyqing1992/qijiu-cli"
+    "url": "git+https://github.com/wyqing1992/qijiu-cli.git"
   },
   "type": "module",
   "bin": {

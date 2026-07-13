@@ -21,7 +21,7 @@ export function saveConfig(config) {
 export function getConfig() {
   const cfg = loadConfig();
   if (!cfg) {
-    console.error("❌ 未初始化，请先运行: qijiu init --key <app_key> --secret ***");
+    console.error("❌ 未初始化，请先运行: qijiu init --key <api_key>");
     process.exit(1);
   }
   return cfg;

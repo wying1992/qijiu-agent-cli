@@ -3,7 +3,7 @@
  * qijiu-cli — 企久数据命令行工具
  *
  * 用法:
- *   qijiu init --key <app_key> --secret ***
+ *   qijiu init --key <api_key>
  *   qijiu company get_company_baseinfo 阿里巴巴
  */
 import { getConfig, saveConfig } from "./config.js";
@@ -18,23 +18,22 @@ if (args[0] === "init") {
     return idx >= 0 ? args[idx + 1] : null;
   };
 
-  const app_key = getArg("--key") || getArg("-k");
-  const app_secret = getArg("--secret") || getArg("-s");
+  const api_key = getArg("--key") || getArg("-k");
   const server = getArg("--server") || "https://mcp.79cloud.cn";
 
-  if (!app_key || !app_secret) {
+  if (!api_key) {
     console.log("qijiu init — 绑定 API Key");
     console.log("");
     console.log("用法:");
-    console.log("  qijiu init --key <app_key> --secret ***");
-    console.log("  qijiu init --key <app_key> --secret *** --server <url>");
+    console.log("  qijiu init --key <api_key>");
+    console.log("  qijiu init --key <api_key> --server <url>");
     process.exit(1);
   }
 
-  saveConfig({ app_key, app_secret, server });
+  saveConfig({ api_key, server });
   console.log("✅ 配置已保存");
   console.log(`   Server: ${server}`);
-  console.log(`   App Key: ${app_key.substring(0, 8)}...`);
+  console.log(`   API Key: ${api_key.substring(0, 12)}...`);
   process.exit(0);
 }
 
@@ -43,7 +42,7 @@ if (args.length === 0) {
   console.log("企久数据 CLI v1.0.0");
   console.log("");
   console.log("用法:");
-  console.log("  qijiu init --key <key> --secret ***   绑定 API Key");
+  console.log("  qijiu init --key <api_key>            绑定 API Key");
   console.log("  qijiu <模块> <工具名> <参数...>         查询");
   console.log("");
   console.log("模块:");

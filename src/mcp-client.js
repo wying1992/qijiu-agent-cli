@@ -15,7 +15,7 @@ const MODULE_PATHS = {
 };
 
 export async function connectAndCall(config, moduleName, toolName, rawArgs) {
-  const { app_key, app_secret, server = "https://mcp.79cloud.cn" } = config;
+  const { api_key, server = "https://mcp.79cloud.cn" } = config;
   const baseUrl = server.replace(/\/$/, "");
   const path = MODULE_PATHS[moduleName];
 
@@ -27,8 +27,7 @@ export async function connectAndCall(config, moduleName, toolName, rawArgs) {
   const transport = new StreamableHTTPClientTransport(new URL(`${baseUrl}${path}`), {
     requestInit: {
       headers: {
-        "X-App-Key": app_key,
-        "X-App-Secret": app_secret,
+        "Authorization": `Bearer ${api_key}`,
       },
     },
   });
